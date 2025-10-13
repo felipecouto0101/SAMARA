@@ -1,0 +1,18 @@
+{
+  "keywords": [
+    "são paulo"
+  ],
+  "subreddits": [
+    "futebol",
+    "noticias"
+  ],
+  "collection_interval": 60,
+  "posts_per_keyword": 20,
+  "negative_keywords": [
+    "Feira",
+    "prefeitura",
+    "dos santos",
+    "governo",
+    "cidade"
+  ]
+}
