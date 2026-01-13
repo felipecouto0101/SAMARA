@@ -2,7 +2,7 @@ fastapi==0.104.1
 uvicorn==0.24.0
 websockets==12.0
 strawberry-graphql[fastapi]==0.283.3
-aiohttp==3.9.1
+aiohttp==3.13.3
 python-multipart>=0.0.7
 praw==7.7.1
 textblob==0.17.1
